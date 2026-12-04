@@ -1,0 +1,14 @@
+def prime_factors(N) :
+#ch is the container of prime factors
+#d is the the devisor
+    ch = ""
+    d = 2
+    while not(N == 1):
+        if N % 2 == 0:
+            ch = ch + str(d) + "*" 
+            N = N // 2
+        else:
+            d = d + 1
+    return ch
+
+
