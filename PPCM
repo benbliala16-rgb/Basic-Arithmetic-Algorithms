@@ -3,5 +3,5 @@ def PPCM(a, b) :
 
     m = a
     while m % b != 0:
-        m = m + m
+        m = m + a
     return m
