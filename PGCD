@@ -1,8 +1,11 @@
 #the fonction based on Euclids lemma principle
 def PGCD(a, b) :
 
-    while a % b == 0:
+    while a % b != 0:
         r = a % b
         a = b
         b = r
     return b
+pgcd(3,5)#1
+pgcd(5,15)#5
+pgcd(9,9)#9
